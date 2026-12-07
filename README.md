@@ -16,10 +16,10 @@
 
 ```text
 散乱的汇报要点或长段 AI 草稿
-  → 1. 抽出全套每页主标题过一遍「影子甲板测试」：单看标题链必须是一条完整论证骨牌
-  → 2. 屏幕字与演讲稿解耦：屏幕上只留核心断言、数字证据与对比锚点，展开论述放进备注
-  → 3. 按场景分范式写句：观念比稿用图文碰撞与意群断句；经营汇报用「事实 → 洞察 → 推论」
-  → 4. 用真实主语与动词直接咬合因果，彻底删掉“由此 / 从而 / 赋能 / 闭环”
+  → 1. 空间替代语篇：把连续段落改造成层级、对照、表格与架构层，剔除连词胶水与自检元评论
+  → 2. 抽离标题链（Ghost Deck）验证脊骨：每页只完成一次心智跃迁，连读标题即成立完整论证
+  → 3. 三秒入口、按场景定纵深：有人讲时视听解耦，没人讲时用结构化层级自包含完整论据
+  → 4. 多模态分工与动词因果：图文互补或对撞，用实体主语和动词直接咬合因果，远离生活口语与空洞大词
 ```
 
 | 常见 AI 病句写法 | 经 Slide Copy 校准后的策略师成句 | 改在哪里 |
@@ -72,18 +72,19 @@ npx skills add https://github.com/thePlannerIvan/slide-copy --skill slide-copy -
 <details>
 <summary>开发者说明：设计纪律、目录结构与适配边界（普通用户可忽略）</summary>
 
-### 核心机制
+### 核心机制（五条高维原则）
 
-- **媒介物理与影子甲板（Shadow Deck）**：抽离全套页面主标题连读验证逻辑链完整性，区分屏幕字（Canvas）与演讲稿（Speaker Notes）。
-- **双范式分流**：
-  - **观念范式**（比稿 / 品牌策略 / 创意战役）：允许图文错位制造策略顿悟，高潮页采用朗诵意群断句，禁用图文同义复述；
-  - **决策范式**（咨询汇报 / 经营复盘）：主标题作支配全页的 Action Title，严格过 `Fact → Insight → Implication`。
+- **空间替代语篇（Spatial Syntax）**：用层级、位置对照、表格与架构层替代连续段落与连词胶水，过程自检语不上屏。
+- **一页一跃迁与标题链（Ghost Deck）**：每页只完成一次判断、反转或情绪定调，抽离正文连读主标题必须构成完整脊骨。
+- **三秒入口，按场景定纵深**：所有页面都保留三秒认知入口；现场讲述走视听解耦（上屏文案 vs 口播备注），异步阅读走结构化自包含。
+- **多模态分工**：画面、图表与文字互补或对撞，禁用同义反复，图表必带读图结论（Takeaway Callout），图注即微型广告。
+- **动词裁决因果，语域精准落地**：实体主语 + 转化动词直指业务结果，同时守住「不掉生活口语、不悬空洞大词」双防线。
 
 ### 目录结构
 
 ```text
 slide-copy/
-├── SKILL.md                   # 媒介物理、影子甲板、双范式与句子引擎完整规范
+├── SKILL.md                   # 幻灯片文案五条核心原则与跨行业语域校准规范
 └── agents/openai.yaml         # 界面与调度元数据
 ```
 
@@ -108,4 +109,4 @@ slide-copy/
 
 ## English Summary
 
-Slide Copy brings consulting and senior brand-strategy discipline to presentation writing. It enforces a standalone title logic chain ("shadow deck"), decouples scannable on-slide copy from speaker notes, separates conceptual pitch framing from decision decks, and eliminates hollow filler phrasing.
+Slide Copy distills consulting and senior brand-strategy discipline into five first principles for presentation writing: spatial syntax over prose, a standalone Ghost Deck title spine, three-second glance entry with context-calibrated depth (live speaking vs. async reading), visual-verbal division of labor, and causal-verb register free of vernacular drift or hollow jargon.

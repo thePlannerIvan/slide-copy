@@ -8,6 +8,16 @@
 
 ---
 
+<p align="center">
+  <a href="https://demyth.info/skills/#slide-copy" title="在 Planner's Desk 展厅查看完整说明与安装">
+    <img src="https://demyth.info/skills/media/slide-copy-preview-v1.webp" alt="Slide Copy 产品交互演示：拒绝散文 PPT，标题即判断" width="100%" />
+  </a>
+</p>
+
+<p align="center">
+  <em>拒绝散文 PPT，标题即判断：高密度可扫读上屏文案规范 · <a href="https://demyth.info/skills/#slide-copy">在 Planner's Desk 展厅查看完整说明与安装 ↗</a></em>
+</p>
+
 ## 一句话看懂：它帮你做什么
 
 让普通对话直接写 PPT 文案，十次有九次会出现：标题全是“现状分析 / 优化建议”这种无效标签、页面塞满提词器一样的完整段落、图片跟标题同义反复、以及满屏“赋能 / 闭环 / 抓手”的空洞大词。

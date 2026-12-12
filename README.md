@@ -88,7 +88,7 @@ npx skills add https://github.com/thePlannerIvan/slide-copy --skill slide-copy -
 - **一页一跃迁与标题链（Ghost Deck）**：每页只完成一次判断、反转或情绪定调，抽离正文连读主标题必须构成完整脊骨。
 - **三秒入口，按场景定纵深**：所有页面都保留三秒认知入口；现场讲述走视听解耦（上屏文案 vs 口播备注），异步阅读走结构化自包含。
 - **多模态分工**：画面、图表与文字互补或对撞，禁用同义反复，图表必带读图结论（Takeaway Callout），图注即微型广告。
-- **动词裁决因果，语域精准落地**：实体主语 + 转化动词直指业务结果，同时守住「不掉生活口语、不悬空洞大词」双防线。
+- **动词裁决因果，语域精准落地**：实体主语 + 转化动词直指业务结果，同时守住「不掉生活口语、不悬空洞大词」双重底线。
 
 ### 目录结构
 
@@ -113,8 +113,8 @@ slide-copy/
 ## 相关项目
 
 - [Storytelling](https://github.com/thePlannerIvan/storytelling) —— 打破流水账的叙事推进引擎
-- [Planners Proposal](https://github.com/thePlannerIvan/planners-proposal) —— 商业提案策略共创与 Storyline 工作台
-- [Planners Bypage](https://github.com/thePlannerIvan/planners-bypage) —— 逐页 PPT 文案、配图与核查工作台
+- [Planners Proposal](https://github.com/thePlannerIvan/planners-proposal) —— 商业提案主线（Storyline）共创与审阅协议
+- [Planners Bypage](https://github.com/thePlannerIvan/planners-bypage) —— PPT 逐页正文展开、示意图与事实核查协议
 - [Planners Board](https://github.com/thePlannerIvan/planners-board) —— SVG / PPTX 制作与看图返修工作台
 
 ## English Summary

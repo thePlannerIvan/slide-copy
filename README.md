@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://demyth.info/skills/#slide-copy" title="在 Planner's Desk 展厅查看完整说明与安装">
-    <img src="https://demyth.info/skills/media/slide-copy-preview-v1.webp" alt="Slide Copy 产品交互演示：拒绝散文 PPT，标题即判断" width="100%" />
+    <img src="https://demyth.info/skills/media/slide-copy-preview-v4.webp" alt="Slide Copy 产品交互演示：拒绝散文 PPT，标题即判断" width="100%" />
   </a>
 </p>
 

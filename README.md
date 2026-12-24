@@ -1,10 +1,10 @@
-# Slide Copy
+# <img src="assets/planners-desk.svg" width="32" height="32" alt="" /> Slide Copy
 
 [![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-2563eb)](LICENSE)
 
 **专治 AI 写 PPT 像写长文章、满屏大词却看不出结论——用咨询顾问 + 资深广告策略师的双重文案纪律，让每页 3 秒抓重点、所有标题连成一条逻辑链。**
 
-> 作者：阿祖不看 TVC（小红书同名）· [demyth.info](https://demyth.info) · [Lawyif@163.com](mailto:Lawyif@163.com)
+> [Planner’s Desk](https://demyth.info/skills/) · 作者：阿祖不看 TVC（小红书同名）· [demyth.info](https://demyth.info) · [Lawyif@163.com](mailto:Lawyif@163.com)
 
 ---
 
